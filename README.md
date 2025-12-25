@@ -1,112 +1,112 @@
-# Was Webseiten über dich wissen
+# What Websites Know About You
 
-Eine interaktive Demonstration, die zeigt, welche Informationen Webseiten beim Besuch über dich sammeln können - ganz ohne Login oder Cookies.
+An interactive demonstration showing what information websites can collect about you when you visit them - without any login or cookies required.
 
-## 🎯 Über dieses Projekt
+## 🎯 About This Project
 
-Dieses Projekt demonstriert transparent, welche technischen Informationen dein Browser und deine Internetverbindung preisgeben, wenn du eine Webseite besuchst. Es dient der Aufklärung über digitale Privatsphäre und Browser-Fingerprinting.
+This project transparently demonstrates what technical information your browser and internet connection reveal when you visit a website. It serves as an educational tool about digital privacy and browser fingerprinting.
 
-## ✨ Erfasste Informationen
+## ✨ Collected Information
 
-Die Anwendung zeigt folgende Daten an:
+The application displays the following data:
 
-### Netzwerk-Informationen
-- **IP-Adresse**: Deine öffentliche IP-Adresse
-- **Standort**: Ungefährer geografischer Standort (basierend auf IP)
-- **ISP**: Dein Internet-Service-Provider
+### Network Information
+- **IP Address**: Your public IP address
+- **Location**: Approximate geographic location (based on IP)
+- **ISP**: Your Internet Service Provider
 
 ### Browser & System
-- **Betriebssystem**: Windows, macOS, Linux, Android, iOS
+- **Operating System**: Windows, macOS, Linux, Android, iOS
 - **Browser**: Chrome, Firefox, Safari, Edge, Opera
-- **User-Agent**: Vollständige Browser-Identifikation
-- **Plattform**: Technische Plattform-Details
+- **User-Agent**: Complete browser identification string
+- **Platform**: Technical platform details
 
-### Hardware-Informationen
-- **Bildschirmauflösung**: Größe deines Displays
-- **Fenster-Größe**: Aktuelle Browser-Fenster-Größe
-- **CPU-Kerne**: Anzahl der Prozessorkerne
-- **RAM**: Ungefährer Arbeitsspeicher
-- **Touch-Unterstützung**: Ob dein Gerät Touchscreen hat
+### Hardware Information
+- **Screen Resolution**: Size of your display
+- **Window Size**: Current browser window dimensions
+- **CPU Cores**: Number of processor cores
+- **RAM**: Approximate memory available
+- **Touch Support**: Whether your device has a touchscreen
 
-### Fingerprinting-Techniken
-- **Canvas Fingerprint**: Eindeutiger digitaler Fingerabdruck via Canvas API
-- **WebGL Vendor**: Grafikkarten-Informationen
-- **Installierte Schriftarten**: Anzahl erkannter Systemschriftarten
-- **Zeitzone & Sprache**: Regionale Einstellungen
-- **Cookies & Do Not Track**: Browser-Einstellungen
+### Fingerprinting Techniques
+- **Canvas Fingerprint**: Unique digital fingerprint via Canvas API
+- **WebGL Vendor**: Graphics card information
+- **Installed Fonts**: Number of detected system fonts
+- **Timezone & Language**: Regional settings
+- **Cookies & Do Not Track**: Browser privacy settings
 
 ## 🚀 Installation
 
-### Voraussetzungen
-- [Node.js](https://nodejs.org/) (Version 14 oder höher)
-- npm (wird mit Node.js installiert)
+### Prerequisites
+- [Node.js](https://nodejs.org/) (Version 14 or higher)
+- npm (installed with Node.js)
 
-### Schritte
+### Steps
 
-1. **Repository klonen**
+1. **Clone the repository**
    ```bash
    git clone https://github.com/Joosibaeri/what-websites-know.git
    cd what-websites-know
    ```
 
-2. **Abhängigkeiten installieren**
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-3. **Server starten**
+3. **Start the server**
    ```bash
    npm start
    ```
 
-4. **Im Browser öffnen**
+4. **Open in browser**
    
-   Öffne deinen Browser und navigiere zu:
+   Open your browser and navigate to:
    ```
    http://localhost:3000
    ```
 
-## 📋 Verwendung
+## 📋 Usage
 
-Nach dem Start des Servers wird automatisch eine Webseite angezeigt, die alle verfügbaren Informationen sammelt und in einer übersichtlichen Tabelle darstellt. Die Daten werden **nicht gespeichert** - sie dienen nur zur Demonstration.
+After starting the server, a webpage will automatically display all available information collected in a clear table format. The data is **not stored** - it's only for demonstration purposes.
 
-## 🛠️ Technologie-Stack
+## 🛠️ Technology Stack
 
-- **Backend**: Node.js mit Express
-- **Frontend**: Vanilla JavaScript (kein Framework)
-- **API**: ipapi.co für IP-Geolocation
-- **Styling**: Einfaches CSS
+- **Backend**: Node.js with Express
+- **Frontend**: Vanilla JavaScript (no framework)
+- **API**: ipapi.co for IP geolocation
+- **Styling**: Simple CSS
 
-## 🔒 Datenschutz
+## 🔒 Privacy
 
-**Wichtig**: Diese Anwendung speichert keine Daten! Alle angezeigten Informationen werden nur im Browser des Besuchers verarbeitet und nicht auf dem Server gespeichert. Das Projekt dient ausschließlich Bildungszwecken.
+**Important**: This application does not store any data! All displayed information is only processed in the visitor's browser and is not saved on the server. This project is for educational purposes only.
 
-## 📚 Lernziele
+## 📚 Learning Objectives
 
-Dieses Projekt hilft zu verstehen:
-- Welche Informationen Browser standardmäßig preisgeben
-- Wie Browser-Fingerprinting funktioniert
-- Warum digitale Privatsphäre wichtig ist
-- Grundlagen von Client- und Server-Side Tracking
+This project helps you understand:
+- What information browsers reveal by default
+- How browser fingerprinting works
+- Why digital privacy is important
+- Basics of client-side and server-side tracking
 
-## 🤝 Beitragen
+## 🤝 Contributing
 
-Beiträge sind willkommen! Wenn du Verbesserungen hast:
+Contributions are welcome! If you have improvements:
 
-1. Forke das Repository
-2. Erstelle einen Feature-Branch (`git checkout -b feature/NeuesFeature`)
-3. Committe deine Änderungen (`git commit -m 'Füge neues Feature hinzu'`)
-4. Pushe zum Branch (`git push origin feature/NeuesFeature`)
-5. Öffne einen Pull Request
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/NewFeature`)
+3. Commit your changes (`git commit -m 'Add new feature'`)
+4. Push to the branch (`git push origin feature/NewFeature`)
+5. Open a Pull Request
 
-## 📄 Lizenz
+## 📄 License
 
-Siehe [LICENSE](LICENSE) Datei für Details.
+See [LICENSE](LICENSE) file for details.
 
-## ⚠️ Haftungsausschluss
+## ⚠️ Disclaimer
 
-Dieses Tool dient ausschließlich Bildungszwecken. Die gezeigten Techniken sollten nicht für illegale Zwecke oder ohne Zustimmung der Nutzer eingesetzt werden. Respektiere immer die Privatsphäre anderer Menschen.
+This tool is for educational purposes only. The techniques shown should not be used for illegal purposes or without user consent. Always respect other people's privacy.
 
-## 📧 Kontakt
+## 📧 Contact
 
-Bei Fragen oder Anregungen erstelle bitte ein Issue im Repository.
+For questions or suggestions, please create an issue in the repository.

@@ -1,7 +1,7 @@
 {
   "name": "internet-tracking-demo",
   "version": "1.0.0",
-  "description": "Eine interaktive Web-Anwendung, die demonstriert, welche Informationen Webseiten beim Besuch über dich sammeln können - inklusive IP-Adresse, Browser-Fingerprinting, System-Details und mehr. Dient der Aufklärung über digitale Privatsphäre.",
+  "description": "An interactive web application that demonstrates what information websites can collect about you when you visit them - including IP address, browser fingerprinting, system details, and more. Serves as an educational tool about digital privacy.",
   "main": "server.js",
   "scripts":  {
     "start": "node server.js"
