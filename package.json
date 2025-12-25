@@ -1,7 +1,7 @@
 {
   "name": "internet-tracking-demo",
   "version": "1.0.0",
-  "description": "Zeigt was das Internet über dich weiß",
+  "description": "An interactive web application that demonstrates what information websites can collect about you when you visit them - including IP address, browser fingerprinting, system details, and more. Serves as an educational tool about digital privacy.",
   "main": "server.js",
   "scripts":  {
     "start": "node server.js"
