@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Was das Internet über dich weiß</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            font-size: 24px;
+        }
+        table {
+            border-collapse: collapse;
+            background:  white;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color:  #f0f0f0;
+        }
+        .loading {
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <h1>Was das Internet über dich weiß</h1>
+    <p>Diese Daten können Websites beim Besuch erfassen (werden hier nicht gespeichert):</p>
+    
+    <table>
+        <tr>
+            <th>Information</th>
+            <th>Wert</th>
+        </tr>
+        <tr>
+            <td>IP-Adresse</td>
+            <td id="ip" class="loading">Lädt...</td>
+        </tr>
+        <tr>
+            <td>Standort (ungefähr)</td>
+            <td id="location" class="loading">Lädt...</td>
+        </tr>
+        <tr>
+            <td>ISP (Internet-Anbieter)</td>
+            <td id="isp" class="loading">Lädt...</td>
+        </tr>
+        <tr>
+            <td>Betriebssystem</td>
+            <td id="os"></td>
+        </tr>
+        <tr>
+            <td>Browser</td>
+            <td id="browser"></td>
+        </tr>
+        <tr>
+            <td>Bildschirmauflösung</td>
+            <td id="screen"></td>
+        </tr>
+        <tr>
+            <td>Fenster-Größe</td>
+            <td id="window"></td>
+        </tr>
+        <tr>
+            <td>Zeitzone</td>
+            <td id="timezone"></td>
+        </tr>
+        <tr>
+            <td>Sprache</td>
+            <td id="language"></td>
+        </tr>
+        <tr>
+            <td>Cookies aktiviert</td>
+            <td id="cookies"></td>
+        </tr>
+        <tr>
+            <td>Do Not Track</td>
+            <td id="dnt"></td>
+        </tr>
+        <tr>
+            <td>User-Agent</td>
+            <td id="useragent"></td>
+        </tr>
+        <tr>
+            <td>Plattform</td>
+            <td id="platform"></td>
+        </tr>
+        <tr>
+            <td>CPU Kerne</td>
+            <td id="cores"></td>
+        </tr>
+        <tr>
+            <td>RAM (ungefähr)</td>
+            <td id="ram"></td>
+        </tr>
+        <tr>
+            <td>Touch-Unterstützung</td>
+            <td id="touch"></td>
+        </tr>
+        <tr>
+            <td>Canvas Fingerprint</td>
+            <td id="canvas"></td>
+        </tr>
+        <tr>
+            <td>WebGL Vendor</td>
+            <td id="webgl"></td>
+        </tr>
+        <tr>
+            <td>Installierte Schriftarten (Anzahl)</td>
+            <td id="fonts"></td>
+        </tr>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
