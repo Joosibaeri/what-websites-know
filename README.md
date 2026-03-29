@@ -37,9 +37,7 @@ The application displays the following data:
 
 ## 🚀 Installation
 
-### Prerequisites
-- [Node.js](https://nodejs.org/) (Version 14 or higher)
-- npm (installed with Node.js)
+No server or build step required! The site runs entirely in your browser.
 
 ### Steps
 
@@ -49,37 +47,30 @@ The application displays the following data:
    cd what-websites-know
    ```
 
-2. **Install dependencies**
-   ```bash
-   npm install
+2. **Open in browser**
+
+   Simply open `index.html` directly in your browser:
+   ```
+   open index.html        # macOS
+   start index.html       # Windows
+   xdg-open index.html    # Linux
    ```
 
-3. **Start the server**
-   ```bash
-   npm start
-   ```
-
-4. **Open in browser**
-   
-   Open your browser and navigate to:
-   ```
-   http://localhost:3000
-   ```
+   Or host it on any static file server / GitHub Pages.
 
 ## 📋 Usage
 
-After starting the server, a webpage will automatically display all available information collected in a clear table format. The data is **not stored** - it's only for demonstration purposes.
+Open `index.html` in a browser. The page will automatically display all available information in a clear table format. IP geolocation data is fetched directly from [ipapi.co](https://ipapi.co) in the browser — no backend needed. The data is **not stored** - it's only for demonstration purposes.
 
 ## 🛠️ Technology Stack
 
-- **Backend**: Node.js with Express
-- **Frontend**: Vanilla JavaScript (no framework)
-- **API**: ipapi.co for IP geolocation
+- **Frontend**: Vanilla JavaScript (no framework, no build step)
+- **API**: [ipapi.co](https://ipapi.co) for IP geolocation (called directly from the browser)
 - **Styling**: Simple CSS
 
 ## 🔒 Privacy
 
-**Important**: This application does not store any data! All displayed information is only processed in the visitor's browser and is not saved on the server. This project is for educational purposes only.
+**Important**: This application does not store any data! All displayed information is only processed in the visitor's browser and is not saved anywhere. IP geolocation is resolved directly by your browser via a public API. This project is for educational purposes only.
 
 ## 📚 Learning Objectives
 

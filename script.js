@@ -67,21 +67,25 @@ function detectFonts() {
     return detected;
 }
 
-// IP & Location Informationen von API holen
+// IP & Location Informationen direkt von externer API holen (kein Backend nötig)
 async function getIPInfo() {
     try {
-        const response = await fetch('/api/info');
+        const response = await fetch('https://ipapi.co/json/');
         const data = await response.json();
-        
+
+        const location = [data.city, data.region, data.country_name]
+            .filter(part => part && part.trim())
+            .join(', ') || 'Unbekannt';
+
         document.getElementById('ip').textContent = data.ip || 'Nicht verfügbar';
-        document. getElementById('location').textContent = data.location || 'Nicht verfügbar';
-        document.getElementById('isp').textContent = data.isp || 'Nicht verfügbar';
-        document. getElementById('ip').classList.remove('loading');
+        document.getElementById('location').textContent = location;
+        document.getElementById('isp').textContent = data.org || 'Nicht verfügbar';
+        document.getElementById('ip').classList.remove('loading');
         document.getElementById('location').classList.remove('loading');
         document.getElementById('isp').classList.remove('loading');
     } catch (error) {
         document.getElementById('ip').textContent = 'Fehler beim Laden';
-        document. getElementById('location').textContent = 'Fehler beim Laden';
+        document.getElementById('location').textContent = 'Fehler beim Laden';
         document.getElementById('isp').textContent = 'Fehler beim Laden';
     }
 }
